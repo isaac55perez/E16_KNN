@@ -1,0 +1,10 @@
+[project]
+name = "knn-sentence-classifier"
+version = "0.1.0"
+description = "A sentence classifier using KNN."
+requires-python = ">=3.8"
+dependencies = [
+    "scikit-learn",
+    "sentence-transformers",
+    "pandas",
+]

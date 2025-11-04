@@ -1,0 +1,26 @@
+# Tasks for KNN Sentence Classification
+
+- [x] Create PRD document.
+- [x] Create plan document.
+- [x] Create tasks document.
+- [x] Create init document for Gemini.
+- [x] Create README document.
+- [x] Set up `uv` virtual environment.
+- [x] Install `scikit-learn`, `sentence-transformers`, and `pandas`.
+- [x] Generate 30 sentences for the "Sports" group.
+- [x] Generate 30 sentences for the "Science & Innovation" group.
+- [x] Generate 30 sentences for the "Animals & Pets" group.
+- [x] Create a pandas DataFrame to hold the sentences and their original groups.
+- [x] Load a pre-trained sentence transformer model.
+- [x] Encode all 90 sentences into embeddings.
+- [x] Apply K-Means clustering with K=3.
+- [x] Add the `kmean_group_id` to the DataFrame.
+- [x] Calculate and print the K-Means success rate.
+- [x] Generate 20 new random sentences.
+- [x] Encode the new sentences into embeddings.
+- [x] Create and train a KNN classifier.
+- [x] Predict the group for the new sentences with K=2.
+- [x] Predict the group for the new sentences with K=3.
+- [x] Predict the group for the new sentences with K=4.
+- [x] Create and display a final table with the results.
+- [x] Update the README with final instructions and results.
